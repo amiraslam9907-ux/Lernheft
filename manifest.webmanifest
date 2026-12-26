@@ -1,0 +1,14 @@
+{
+  "name": "Lernheft",
+  "short_name": "Lernheft",
+  "description": "German A1 · A2 · B1 revision: concepts, sentence builder, quizzes and flashcards.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F5F2",
+  "theme_color": "#F4F5F2",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

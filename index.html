@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lernheft</title>
+<meta name="theme-color" content="#F4F5F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12161D" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Lernheft">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* the same small reset the claude.ai artifact page gets */
+:root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+body { margin: 0; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><b>Lernheft</b><span>German A1 · A2 · B1 — Anuj Sir's notes + Netzwerk neu A2 + A2 concepts + Sentence builder</span></div>
+    <div class="sync" id="sync" data-s="local"><i></i><em>Saved on this device</em></div>
+    <nav class="tabs" aria-label="Sections">
+      <button data-go="home">Home</button>
+      <button data-go="learn">Learn</button>
+      <button data-go="concepts"><span class="tab-l">Concepts</span><span class="tab-s">Map</span></button>
+      <button data-go="cards">Cards</button>
+      <button data-go="quiz">Quiz</button>
+      <button data-go="exam">Exam</button>
+    </nav>
+  </div>
+</header>
+<div class="upd" id="update" role="status" hidden><span>New version available</span><button type="button" class="btn sm" id="updateBtn">Update</button></div>
+<main class="wrap" id="main"></main>
+<div class="hlbar" id="hlbar" role="toolbar" aria-label="Highlight" hidden></div>
+
+<script src="data-a1.js" charset="utf-8"></script>
+<script src="data-a2.js" charset="utf-8"></script>
+<script src="data-a2tools.js" charset="utf-8"></script>
+<script src="data-nw1.js" charset="utf-8"></script>
+<script src="data-nw2.js" charset="utf-8"></script>
+<script src="data-c1.js" charset="utf-8"></script>
+<script src="data-c2.js" charset="utf-8"></script>
+<script src="data-c3.js" charset="utf-8"></script>
+<script src="data-c4.js" charset="utf-8"></script>
+<script src="data-c5.js" charset="utf-8"></script>
+<script src="data-b1.js" charset="utf-8"></script>
+<script src="data-s1.js" charset="utf-8"></script>
+<script src="app.js" charset="utf-8"></script>
+</body>
+</html>
